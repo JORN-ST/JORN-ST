@@ -1,13 +1,13 @@
-# Andre-ZCODE
+# Andrzej Zakrzewski
 
-### C/C++ Systems & Performance Engineer
+### Senior Embedded Software Engineer | C/C++ | Embedded Linux | ARM & MIPS | Networking / GPON | SIMD & DSP Optimization
 
-Electronics and telecommunications engineer with around 10 years of C programming experience. I build and investigate native software, embedded Linux systems, DSP workloads and CPU performance. My current focus is native AI inference and heterogeneous computing.
+Electronics and telecommunications engineer with 11+ years of experience developing embedded software and firmware for networking and telecommunications devices. I work across bare-metal microcontrollers and embedded Linux, building reliable real-time systems and communication interfaces. My experience includes ARM and MIPS platforms, GPON equipment, and performance-focused DSP and SIMD software.
 
-- **Core:** C, C++, CMake, Linux, embedded systems
-- **Performance:** SIMD, AVX2/FMA, SSE2, NEON, FFT, multithreading, profiling
-- **Domains:** DSP, complex-IQ signal processing, telecommunications
-- **Exploring:** Rust, PyTorch, LibTorch and native AI inference
+- **Embedded:** C, C++, bare-metal firmware, Embedded Linux, RTOS, ARM, MIPS, STM8
+- **Networking & interfaces:** GPON, OMCI, TR-069, SNMP, UART, SPI, I2C
+- **Performance & DSP:** SIMD, AVX2/FMA, SSE2, NEON, FFT, multithreading, profiling
+- **Systems:** real-time software, VxWorks, QNX, Linux, hardware/firmware integration
 
 ---
 
@@ -15,7 +15,7 @@ Electronics and telecommunications engineer with around 10 years of C programmin
 
 ### [Native Convolution Engine 2.0](https://github.com/JORN-ST/native-convolution-engine)
 
-An experimental native engine for complex-IQ FIR and FFT convolution, with numerical verification against an FP64 reference.
+A personal performance-engineering project for complex-IQ FIR and FFT convolution, complementing my work in embedded systems, telecommunications and DSP. It includes numerical verification against an FP64 reference.
 
 [![CI](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/ci.yml)
 [![Performance Regression](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/performance-regression.yml/badge.svg?branch=main)](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/performance-regression.yml)
@@ -43,21 +43,17 @@ An experimental native engine for complex-IQ FIR and FFT convolution, with numer
 
 ---
 
-## Engineering interests
+## Engineering focus
 
 | Area | Technologies and topics |
 |---|---|
-| Native development | C, C++, CMake, GCC, Clang |
-| Embedded systems | Embedded Linux, RTOS, ARM, device interfaces |
-| Telecommunications | GPON, LTE, complex IQ, DSP |
-| Performance engineering | SIMD, FFT, multithreading, profiling, benchmarking |
-| Quality and automation | Git, GitHub Actions, CTest, sanitizers, CodeQL |
-| Current learning | Rust, PyTorch, LibTorch, native AI inference |
-
-## Current direction
-
-Building a reusable C++ API and C ABI, exploring streaming DSP, improving reproducible latency and throughput measurements, and investigating ML framework integration.
+| Embedded development | C, C++, bare-metal firmware, Embedded Linux, RTOS |
+| Platforms | ARM Cortex-M, ARM, MIPS, STM8 |
+| Networking & telecom | GPON, OMCI, TR-069, SNMP, IoT gateways |
+| Hardware interfaces | UART, SPI, I2C, firmware/hardware integration |
+| DSP & performance | SIMD, FFT, complex-IQ processing, multithreading, profiling |
+| Safety-critical systems | VxWorks, QNX, real-time software |
 
 ---
 
-[Explore my repositories](https://github.com/JORN-ST?tab=repositories) · [View the main project](https://github.com/JORN-ST/native-convolution-engine)
+[LinkedIn](https://www.linkedin.com/in/andrzej-zakrzewski/) · [Explore my repositories](https://github.com/JORN-ST?tab=repositories) · [View the main project](https://github.com/JORN-ST/native-convolution-engine)
