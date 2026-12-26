@@ -57,3 +57,20 @@ A personal performance-engineering project for complex-IQ FIR and FFT convolutio
 ---
 
 [LinkedIn](https://www.linkedin.com/in/andrzej-zakrzewski/) · [Explore my repositories](https://github.com/JORN-ST?tab=repositories) · [View the main project](https://github.com/JORN-ST/native-convolution-engine)
+
+## modernTR
+
+New project: a modern TR-069/TR-181 stack for GPON ONT management.
+
+- **libtrModern** - C11/C++23 library, full TR-181 Device:2.14 model
+  generated from Broadband Forum XML, 3832 parameters, zero-allocation codec
+- **modern-acs** - Go ACS server, TimescaleDB telemetry, device profiles
+- **ont-simulator** - C++23 ONT simulator based on libtrModern
+
+Goals: one library on both ACS and ONT side, full data model in RAM,
+deterministic performance, predictive GPON telemetry, mutual TLS,
+USP/MQTT bridge, prototype device on RTL960.
+
+- https://github.com/JORN-ST/libtrModern
+- https://github.com/JORN-ST/modern-acs
+- https://github.com/JORN-ST/ont-simulator
