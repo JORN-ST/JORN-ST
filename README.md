@@ -1,76 +1,59 @@
 # Andrzej Zakrzewski
 
-### Senior Embedded Software Engineer | C/C++ | Embedded Linux | ARM & MIPS | Networking / GPON | SIMD & DSP Optimization
+**Senior Embedded Software Engineer | C/C++ | Embedded Linux | ARM & MIPS | Networking / GPON | DSP & SIMD**
 
-Electronics and telecommunications engineer with 11+ years of experience developing embedded software and firmware for networking and telecommunications devices. I work across bare-metal microcontrollers and embedded Linux, building reliable real-time systems and communication interfaces. My experience includes ARM and MIPS platforms, GPON equipment, and performance-focused DSP and SIMD software.
+Electronics and telecommunications engineer with 11+ years of experience developing embedded software and firmware for networking and telecommunications equipment.
 
-- **Embedded:** C, C++, bare-metal firmware, Embedded Linux, RTOS, ARM, MIPS, STM8
-- **Networking & interfaces:** GPON, OMCI, TR-069, SNMP, UART, SPI, I2C
-- **Performance & DSP:** SIMD, AVX2/FMA, SSE2, NEON, FFT, multithreading, profiling
-- **Systems:** real-time software, VxWorks, QNX, Linux, hardware/firmware integration
+I work across bare-metal microcontrollers and embedded Linux, building reliable real-time systems and communication interfaces. My experience includes ARM and MIPS platforms, GPON equipment, DSP, and performance-focused C/C++ software.
 
----
+## Core expertise
 
-## Featured work
+- **Embedded systems:** C, C++, bare-metal firmware, Embedded Linux, RTOS
+- **Platforms:** ARM Cortex-M, ARM, MIPS, STM8
+- **Networking:** GPON, OMCI, TR-069/TR-181, TR-069 ACS/ONU concepts, SNMP
+- **Hardware interfaces:** UART, SPI, I2C, firmware/hardware integration
+- **Performance engineering:** SIMD, AVX2/FMA, SSE2, NEON, FFT, multithreading, profiling
+- **Real-time platforms:** VxWorks, QNX, Linux
 
-### [Native Convolution Engine 2.0](https://github.com/JORN-ST/native-convolution-engine)
+## Featured projects
 
-A personal performance-engineering project for complex-IQ FIR and FFT convolution, complementing my work in embedded systems, telecommunications and DSP. It includes numerical verification against an FP64 reference.
+### [Native Convolution Engine](https://github.com/JORN-ST/native-convolution-engine)
 
-[![CI](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/ci.yml)
-[![Performance Regression](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/performance-regression.yml/badge.svg?branch=main)](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/performance-regression.yml)
-[![CPU Compatibility](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/cpu-compatibility.yml/badge.svg?branch=main)](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/cpu-compatibility.yml)
-[![CodeQL](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/codeql.yml)
-[![Android NDK](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/android-ndk.yml/badge.svg?branch=main)](https://github.com/JORN-ST/native-convolution-engine/actions/workflows/android-ndk.yml)
+A C++20 performance-engineering project for complex-IQ FIR and FFT convolution, with runtime CPU dispatch, numerical verification, autotuning, and CI-based regression checks.
 
-**Implementations:** [C++20](https://github.com/JORN-ST/native-convolution-engine/tree/main) · [C11](https://github.com/JORN-ST/native-convolution-engine/tree/c11) · [C++11](https://github.com/JORN-ST/native-convolution-engine/tree/cpp11) · [Rust](https://github.com/JORN-ST/native-convolution-engine/tree/rust)
+**Highlights:** AVX2/FMA, SSE2, NEON, FFTW, overlap-save and overlap-add, worker pools, persistent FFT plans, cross-platform validation.
 
-**Engineering highlights**
-- Runtime CPU dispatch: AVX2/FMA, SSE2, NEON and scalar paths in the C/C++ variants.
-- FFTW overlap-save and overlap-add, persistent worker pools and reusable FFT plans in the C/C++ implementations.
-- Empirical autotuning, numerical verification, CPU compatibility and performance-regression checks.
-- Linux, Windows and Android NDK validation.
+**Implementations:** [C++20](https://github.com/JORN-ST/native-convolution-engine) · [C11](https://github.com/JORN-ST/native-convolution-engine/tree/c11) · [C++11](https://github.com/JORN-ST/native-convolution-engine/tree/cpp11) · [Rust](https://github.com/JORN-ST/native-convolution-engine/tree/rust)
 
-### Selected validation results
+### [Modern TR-069/TR-181](https://github.com/JORN-ST/libtrModern)
 
-- **Cloud benchmark (21 Dec 2026):** C++20 direct AVX2/FMA FIR reached 20.7–23.3× scalar throughput at one thread on the measured workloads. The best median configuration reached 324.04 million complex samples/s (32 taps, four threads).
-- **QEMU portability (22 Dec 2026):** 4,680/4,680 numerical configurations and 44/44 functional checks passed across C11, C++11 and C++20 on emulated ARM and MIPS targets.
-- **Android NDK:** 360 numerical checks passed on Android 14 x86-64 emulators. These emulated results are not physical-device throughput measurements.
+A modern telecommunications stack for GPON ONT management:
 
-**Reports and project activity:** [Cloud benchmark](https://github.com/JORN-ST/native-convolution-engine/blob/main/benchmarks/cloud-2026-12-21.md) · [QEMU report (PDF, Polish)](https://github.com/JORN-ST/native-convolution-engine/blob/main/docs/benchmarks/NCE-QEMU-ARM-MIPS-raport.pdf) · [Android benchmark](https://github.com/JORN-ST/native-convolution-engine/blob/main/benchmarks/android-ndk-2026-12-22.md) · [CI history](https://github.com/JORN-ST/native-convolution-engine/actions)
+- [libtrModern](https://github.com/JORN-ST/libtrModern) — C11/C++23 library with a generated TR-181 Device:2.14 data model, high-volume parameter support, and a zero-allocation codec
+- [modern-acs](https://github.com/JORN-ST/modern-acs) — Go ACS server with TimescaleDB telemetry and device profiles
+- [ont-simulator](https://github.com/JORN-ST/ont-simulator) — C++23 ONT simulator with a static libtrModern C ABI
+- [GPON ARM64 ONU simulator](https://github.com/JORN-ST/gpon-arm64-simulator) — ARM64 GPON ONU simulation project
 
-*Results are workload- and revision-specific. This is an experimental benchmark project, not yet a production streaming library.*
+## Engineering principles
 
----
+- Optimize only after profiling and measuring
+- Prefer deterministic behavior and reproducible builds
+- Validate numerical accuracy against reference implementations
+- Automate portability, numerical, performance, and compatibility checks
+- Keep embedded and networked systems observable and maintainable
 
-## Engineering focus
+## Selected validation
 
-| Area | Technologies and topics |
-|---|---|
-| Embedded development | C, C++, bare-metal firmware, Embedded Linux, RTOS |
-| Platforms | ARM Cortex-M, ARM, MIPS, STM8 |
-| Networking & telecom | GPON, OMCI, TR-069, SNMP, IoT gateways |
-| Hardware interfaces | UART, SPI, I2C, firmware/hardware integration |
-| DSP & performance | SIMD, FFT, complex-IQ processing, multithreading, profiling |
-| Safety-critical systems | VxWorks, QNX, real-time software |
+- Cloud benchmark data: AVX2/FMA direct FIR implementations reached 20.7–23.3× scalar throughput at one thread on the measured workloads.
+- The best median configuration reached 324.04 million complex samples/s (32 taps, four threads).
+- QEMU validation passed 4,680 numerical configurations and 44 functional checks across C11, C++11, and C++20 on emulated ARM and MIPS targets.
+- Android NDK validation passed 360 numerical checks on Android 14 x86-64 emulators.
 
----
+*Results are workload- and revision-specific. Personal projects are experimental and not presented as production guarantees.*
 
-[LinkedIn](https://www.linkedin.com/in/andrzej-zakrzewski/) · [Explore my repositories](https://github.com/JORN-ST?tab=repositories) · [View the main project](https://github.com/JORN-ST/native-convolution-engine)
+## Let’s connect
 
-## modernTR
+- [LinkedIn](https://www.linkedin.com/in/andrzej-zakrzewski/)
+- [GitHub repositories](https://github.com/JORN-ST?tab=repositories)
 
-New project: a modern TR-069/TR-181 stack for GPON ONT management.
-
-- **libtrModern** - C11/C++23 library, full TR-181 Device:2.14 model
-  generated from Broadband Forum XML, 3832 parameters, zero-allocation codec
-- **modern-acs** - Go ACS server, TimescaleDB telemetry, device profiles
-- **ont-simulator** - C++23 ONT simulator based on libtrModern
-
-Goals: one library on both ACS and ONT side, full data model in RAM,
-deterministic performance, predictive GPON telemetry, mutual TLS,
-USP/MQTT bridge, prototype device on RTL960.
-
-- https://github.com/JORN-ST/libtrModern
-- https://github.com/JORN-ST/modern-acs
-- https://github.com/JORN-ST/ont-simulator
+Open to senior embedded software engineering opportunities focused on C/C++, embedded Linux, networking, GPON, ARM/MIPS, DSP, or performance engineering.
