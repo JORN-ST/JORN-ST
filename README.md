@@ -1,10 +1,19 @@
 # Andrzej Zakrzewski
 
-**Senior Embedded Software Engineer · C/C++ · Embedded Linux · Telecom & Performance Engineering**
+**Senior Embedded Software Engineer · C/C++ · Embedded Linux · GPON/ONT · TR-069/TR-181 · Performance Engineering**
 
-Electronics and telecommunications engineer with 10+ years of experience developing software and firmware for embedded and networking systems. I focus on resource-constrained platforms, reliable communication, low-level programming and measurable performance improvements.
+Embedded and telecommunications engineer based in **Warsaw, Poland**, with 10+ years of experience delivering resource-constrained software, firmware and systems for ARM/MIPS platforms. My work focuses on reliable device communication, low-level performance, cross-compilation, numerical validation and practical engineering trade-offs.
 
-Based in Warsaw, Poland · [LinkedIn](https://www.linkedin.com/in/andrzej-zakrzewski/) · [All repositories](https://github.com/JORN-ST?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/andrzej-zakrzewski/) · [Technical projects](https://github.com/JORN-ST?tab=repositories)
+
+## Why hire me
+
+- Senior-level experience across C/C++, Embedded Linux, RTOS, bare-metal firmware and telecommunications protocols.
+- Strong low-level debugging and hardware integration background: UART, SPI, I2C, Trace32, ARM Cortex-M/A and MIPS.
+- Builds and verifies portable systems with CMake, GCC/Clang, QEMU, sanitizers and CI.
+- Documents benchmark methods, limitations and architecture instead of presenting results as universal claims.
+
+**Primary areas:** Embedded C/C++, Embedded Linux, GPON/OMCI, TR-069/CWMP, TR-181, ARM/MIPS, DSP/SIMD, systems programming and performance engineering.
 
 ## Technical expertise
 
@@ -17,9 +26,9 @@ Based in Warsaw, Poland · [LinkedIn](https://www.linkedin.com/in/andrzej-zakrze
 | Performance & DSP | SIMD (AVX2/FMA, SSE2, NEON), FFTW, FIR, multithreading, profiling |
 | Engineering tools | GCC, Clang, CMake, GitHub Actions, QEMU, sanitizers, Trace32 |
 
-## Selected engineering projects
+## Featured engineering projects
 
-### [Native Convolution Engine](https://github.com/JORN-ST/native-convolution-engine)
+### 1. [Native Convolution Engine](https://github.com/JORN-ST/native-convolution-engine)
 **High-performance DSP / C++20, C11, C++11 and Rust**
 
 Complex-IQ filtering and FFT convolution with runtime SIMD dispatch, persistent worker pools, FFT plan reuse, autotuning and numerical validation.
@@ -29,7 +38,7 @@ Complex-IQ filtering and FFT convolution with runtime SIMD dispatch, persistent 
 
 [Benchmark methodology and raw results](https://github.com/JORN-ST/native-convolution-engine/blob/main/benchmarks/cloud-2026-12-21.md) · [Releases](https://github.com/JORN-ST/native-convolution-engine/releases) · [CI](https://github.com/JORN-ST/native-convolution-engine/actions)
 
-### [modernTR — Embedded telecom management stack](https://github.com/JORN-ST/libtrModern)
+### 2. [modernTR — Embedded telecom management stack](https://github.com/JORN-ST/libtrModern)
 **C11 / C++23 / Rust / Go**
 
 A coordinated set of projects for device management and simulated ONT/ACS integration:
@@ -42,19 +51,26 @@ A coordinated set of projects for device management and simulated ONT/ACS integr
 
 [Memory layout analysis and measurements](https://github.com/JORN-ST/libtrModern/blob/main/docs/model-memory.md) · [Cross-platform CI](https://github.com/JORN-ST/libtrModern/actions)
 
-### [GPON ARM64 Simulator](https://github.com/JORN-ST/gpon-arm64-simulator)
+### 3. [GPON ARM64 Simulator](https://github.com/JORN-ST/gpon-arm64-simulator)
 **Embedded Linux / C11 / OpenWrt SDK / AArch64**
 
 Offline GPON ONU control-plane model with deterministic provisioning tests, cross-compilation and QEMU validation for Cortex-A53/A55. A functional model, not an emulator of physical GPON hardware.
 
 [Architecture and limitations](https://github.com/JORN-ST/gpon-arm64-simulator/blob/main/docs/ARCHITECTURE.md) · [CI](https://github.com/JORN-ST/gpon-arm64-simulator/actions)
 
-### [PocketTranscode](https://github.com/JORN-ST/PocketTranscode)
+### 4. [PocketTranscode](https://github.com/JORN-ST/PocketTranscode)
 **Android / C++20 / Kotlin / FFmpeg / Vulkan**
 
 Offline video and audio conversion with hardware codec capability detection, CPU SIMD fallback, optional Vulkan scaling and multithreaded native processing.
 
 [Source & build instructions](https://github.com/JORN-ST/PocketTranscode) · [Device measurements](https://github.com/JORN-ST/PocketTranscode/blob/main/docs/MOTOROLA.md) · [Releases](https://github.com/JORN-ST/PocketTranscode/releases)
+
+### 5. [Embedded LTE Gateway Monitor](https://github.com/JORN-ST/embedded-lte-gateway-monitor)
+**C++20 / Embedded Linux / REST API / Web UI**
+
+Lightweight Linux service for LTE signal monitoring, combining threaded data acquisition, file-based IPC and a JSON/HTTP interface for local diagnostics.
+
+[Source & architecture](https://github.com/JORN-ST/embedded-lte-gateway-monitor) · [CI](https://github.com/JORN-ST/embedded-lte-gateway-monitor/actions)
 
 ## Engineering approach
 
