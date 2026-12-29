@@ -1,59 +1,72 @@
 # Andrzej Zakrzewski
 
-**Senior Embedded Software Engineer | C/C++ | Embedded Linux | ARM & MIPS | Networking / GPON | DSP & SIMD**
+**Senior Embedded Software Engineer · C/C++ · Embedded Linux · Telecom & Performance Engineering**
 
-Electronics and telecommunications engineer with 11+ years of experience developing embedded software and firmware for networking and telecommunications equipment.
+Electronics and telecommunications engineer with 10+ years of experience developing software and firmware for embedded and networking systems. I focus on resource-constrained platforms, reliable communication, low-level programming and measurable performance improvements.
 
-I work across bare-metal microcontrollers and embedded Linux, building reliable real-time systems and communication interfaces. My experience includes ARM and MIPS platforms, GPON equipment, DSP, and performance-focused C/C++ software.
+Based in Warsaw, Poland · [LinkedIn](https://www.linkedin.com/in/andrzej-zakrzewski/) · [All repositories](https://github.com/JORN-ST?tab=repositories)
 
-## Core expertise
+## Technical expertise
 
-- **Embedded systems:** C, C++, bare-metal firmware, Embedded Linux, RTOS
-- **Platforms:** ARM Cortex-M, ARM, MIPS, STM8
-- **Networking:** GPON, OMCI, TR-069/TR-181, TR-069 ACS/ONU concepts, SNMP
-- **Hardware interfaces:** UART, SPI, I2C, firmware/hardware integration
-- **Performance engineering:** SIMD, AVX2/FMA, SSE2, NEON, FFT, multithreading, profiling
-- **Real-time platforms:** VxWorks, QNX, Linux
+| Domain | Technologies |
+| --- | --- |
+| Embedded & systems | C, C++, Embedded Linux, bare-metal firmware, RTOS, VxWorks, QNX |
+| CPU architectures | ARM Cortex-M, ARM Cortex-A, MIPS, STM8, x86-64 |
+| Networking & telecom | GPON ONT/ONU, OMCI, TR-069/CWMP, TR-181, SNMP |
+| Hardware integration | UART, SPI, I²C, firmware debugging |
+| Performance & DSP | SIMD (AVX2/FMA, SSE2, NEON), FFTW, FIR, multithreading, profiling |
+| Engineering tools | GCC, Clang, CMake, GitHub Actions, QEMU, sanitizers, Trace32 |
 
-## Featured projects
+## Selected engineering projects
 
 ### [Native Convolution Engine](https://github.com/JORN-ST/native-convolution-engine)
+**High-performance DSP / C++20, C11, C++11 and Rust**
 
-A C++20 performance-engineering project for complex-IQ FIR and FFT convolution, with runtime CPU dispatch, numerical verification, autotuning, and CI-based regression checks.
+Complex-IQ filtering and FFT convolution with runtime SIMD dispatch, persistent worker pools, FFT plan reuse, autotuning and numerical validation.
 
-**Highlights:** AVX2/FMA, SSE2, NEON, FFTW, overlap-save and overlap-add, worker pools, persistent FFT plans, cross-platform validation.
+- Up to **324 million complex samples/s** for a 32-tap C++20 direct FIR using AVX2/FMA and four threads.
+- **20.7–23.3×** single-thread AVX2/FMA throughput relative to scalar C++20 FIR across the measured filter lengths.
 
-**Implementations:** [C++20](https://github.com/JORN-ST/native-convolution-engine) · [C11](https://github.com/JORN-ST/native-convolution-engine/tree/c11) · [C++11](https://github.com/JORN-ST/native-convolution-engine/tree/cpp11) · [Rust](https://github.com/JORN-ST/native-convolution-engine/tree/rust)
+[Benchmark methodology and raw results](https://github.com/JORN-ST/native-convolution-engine/blob/main/benchmarks/cloud-2026-12-21.md) · [Releases](https://github.com/JORN-ST/native-convolution-engine/releases) · [CI](https://github.com/JORN-ST/native-convolution-engine/actions)
 
-### [Modern TR-069/TR-181](https://github.com/JORN-ST/libtrModern)
+### [modernTR — Embedded telecom management stack](https://github.com/JORN-ST/libtrModern)
+**C11 / C++23 / Rust / Go**
 
-A modern telecommunications stack for GPON ONT management:
+A coordinated set of projects for device management and simulated ONT/ACS integration:
 
-- [libtrModern](https://github.com/JORN-ST/libtrModern) — C11/C++23 library with a generated TR-181 Device:2.14 data model, high-volume parameter support, and a zero-allocation codec
-- [modern-acs](https://github.com/JORN-ST/modern-acs) — Go ACS server with TimescaleDB telemetry and device profiles
-- [ont-simulator](https://github.com/JORN-ST/ont-simulator) — C++23 ONT simulator with a static libtrModern C ABI
-- [GPON ARM64 ONU simulator](https://github.com/JORN-ST/gpon-arm64-simulator) — ARM64 GPON ONU simulation project
+- [libtrModern](https://github.com/JORN-ST/libtrModern) — generated TR-181 Device:2.14 model (3,832 parameters), compact offset-based representation and allocation-free CWMP codec.
+- [modern-acs](https://github.com/JORN-ST/modern-acs) — Go ACS server with PostgreSQL/TimescaleDB telemetry.
+- [ont-simulator](https://github.com/JORN-ST/ont-simulator) — portable Rust simulator using the static libtrModern C ABI.
 
-## Engineering principles
+**Measured model-data reduction:** 30.21% on MIPS32 and ARMv7; 50.25% on AArch64 and x86-64 when both C and C++ APIs are linked.
 
-- Optimize only after profiling and measuring
-- Prefer deterministic behavior and reproducible builds
-- Validate numerical accuracy against reference implementations
-- Automate portability, numerical, performance, and compatibility checks
-- Keep embedded and networked systems observable and maintainable
+[Memory layout analysis and measurements](https://github.com/JORN-ST/libtrModern/blob/main/docs/model-memory.md) · [Cross-platform CI](https://github.com/JORN-ST/libtrModern/actions)
 
-## Selected validation
+### [GPON ARM64 Simulator](https://github.com/JORN-ST/gpon-arm64-simulator)
+**Embedded Linux / C11 / OpenWrt SDK / AArch64**
 
-- Cloud benchmark data: AVX2/FMA direct FIR implementations reached 20.7–23.3× scalar throughput at one thread on the measured workloads.
-- The best median configuration reached 324.04 million complex samples/s (32 taps, four threads).
-- QEMU validation passed 4,680 numerical configurations and 44 functional checks across C11, C++11, and C++20 on emulated ARM and MIPS targets.
-- Android NDK validation passed 360 numerical checks on Android 14 x86-64 emulators.
+Offline GPON ONU control-plane model with deterministic provisioning tests, cross-compilation and QEMU validation for Cortex-A53/A55. A functional model, not an emulator of physical GPON hardware.
 
-*Results are workload- and revision-specific. Personal projects are experimental and not presented as production guarantees.*
+[Architecture and limitations](https://github.com/JORN-ST/gpon-arm64-simulator/blob/main/docs/ARCHITECTURE.md) · [CI](https://github.com/JORN-ST/gpon-arm64-simulator/actions)
 
-## Let’s connect
+### [PocketTranscode](https://github.com/JORN-ST/PocketTranscode)
+**Android / C++20 / Kotlin / FFmpeg / Vulkan**
 
-- [LinkedIn](https://www.linkedin.com/in/andrzej-zakrzewski/)
-- [GitHub repositories](https://github.com/JORN-ST?tab=repositories)
+Offline video and audio conversion with hardware codec capability detection, CPU SIMD fallback, optional Vulkan scaling and multithreaded native processing.
 
-Open to senior embedded software engineering opportunities focused on C/C++, embedded Linux, networking, GPON, ARM/MIPS, DSP, or performance engineering.
+[Source & build instructions](https://github.com/JORN-ST/PocketTranscode) · [Device measurements](https://github.com/JORN-ST/PocketTranscode/blob/main/docs/MOTOROLA.md) · [Releases](https://github.com/JORN-ST/PocketTranscode/releases)
+
+## Engineering approach
+
+- Profile first; validate optimizations against a reference implementation.
+- Design for portability, predictable resource usage and maintainability.
+- Use cross-compilation, automated correctness tests, sanitizers and reproducible benchmarks.
+- Document architecture, trade-offs, limitations and measurement protocols.
+
+*The projects above are independent engineering projects. Benchmark results are workload- and revision-specific; the convolution figures were measured on a shared Linux x86-64 cloud VM, and the model-data reductions refer to ELF section sizes, not process RSS.*
+
+## Professional interests
+
+I am open to opportunities in **embedded C/C++, telecommunications, Embedded Linux, systems programming, DSP and performance engineering**. I am also exploring efficient native AI inference and GPU acceleration.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/andrzej-zakrzewski/)
