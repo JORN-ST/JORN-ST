@@ -28,20 +28,10 @@ Embedded and telecommunications engineer based in **Warsaw, Poland**, with 10+ y
 
 ## Featured engineering projects
 
-### 1. [Native Convolution Engine](https://github.com/JORN-ST/native-convolution-engine)
-**High-performance DSP / C++20, C11, C++11 and Rust**
-
-Complex-IQ filtering and FFT convolution with runtime SIMD dispatch, persistent worker pools, FFT plan reuse, autotuning and numerical validation.
-
-- Up to **324 million complex samples/s** for a 32-tap C++20 direct FIR using AVX2/FMA and four threads.
-- **20.7–23.3×** single-thread AVX2/FMA throughput relative to scalar C++20 FIR across the measured filter lengths.
-
-[Benchmark methodology and raw results](https://github.com/JORN-ST/native-convolution-engine/blob/main/benchmarks/cloud-2026-12-21.md) · [Releases](https://github.com/JORN-ST/native-convolution-engine/releases) · [CI](https://github.com/JORN-ST/native-convolution-engine/actions)
-
-### 2. [modernTR — Embedded telecom management stack](https://github.com/JORN-ST/libtrModern)
+### 1. [modernTR — Embedded telecom management stack](https://github.com/JORN-ST/libtrModern)
 **C11 / C++23 / Rust / Go**
 
-A coordinated set of projects for device management and simulated ONT/ACS integration:
+My flagship project: a coordinated stack for TR-069/TR-181 device management and simulated ONT/ACS integration.
 
 - [libtrModern](https://github.com/JORN-ST/libtrModern) — generated TR-181 Device:2.14 model (3,832 parameters), compact offset-based representation and allocation-free CWMP codec.
 - [modern-acs](https://github.com/JORN-ST/modern-acs) — Go ACS server with PostgreSQL/TimescaleDB telemetry.
@@ -50,6 +40,16 @@ A coordinated set of projects for device management and simulated ONT/ACS integr
 **Measured model-data reduction:** 30.21% on MIPS32 and ARMv7; 50.25% on AArch64 and x86-64 when both C and C++ APIs are linked.
 
 [Memory layout analysis and measurements](https://github.com/JORN-ST/libtrModern/blob/main/docs/model-memory.md) · [Cross-platform CI](https://github.com/JORN-ST/libtrModern/actions)
+
+### 2. [Native Convolution Engine](https://github.com/JORN-ST/native-convolution-engine)
+**High-performance DSP / C++20, C11, C++11 and Rust**
+
+Complex-IQ filtering and FFT convolution with runtime SIMD dispatch, persistent worker pools, FFT plan reuse, autotuning and numerical validation.
+
+- Up to **324 million complex samples/s** for a 32-tap C++20 direct FIR using AVX2/FMA and four threads.
+- **20.7–23.3×** single-thread AVX2/FMA throughput relative to scalar C++20 FIR across the measured filter lengths.
+
+[Benchmark methodology and raw results](https://github.com/JORN-ST/native-convolution-engine/blob/main/benchmarks/cloud-2026-12-21.md) · [Releases](https://github.com/JORN-ST/native-convolution-engine/releases) · [CI](https://github.com/JORN-ST/native-convolution-engine/actions)
 
 ### 3. [GPON ARM64 Simulator](https://github.com/JORN-ST/gpon-arm64-simulator)
 **Embedded Linux / C11 / OpenWrt SDK / AArch64**
